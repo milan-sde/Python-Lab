@@ -1,0 +1,8 @@
+low level, high level ,mid level
+procedural, OOP
+how , what 
+
+extensible
+embedded
+
+1,000,000 - after every comma its treated as different arguement
